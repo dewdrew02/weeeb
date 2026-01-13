@@ -1,0 +1,57 @@
+:root {
+    --tmdb-dark-blue: #032541;
+    --tmdb-light-blue: #01b4e4;
+}
+
+body { font-family: 'Source Sans Pro', sans-serif; margin: 0; }
+
+/* Navbar */
+header { background: var(--tmdb-dark-blue); color: white; padding: 20px; }
+
+/* Hero Section */
+.hero { 
+    background: linear-gradient(to right, rgba(3,37,65, 0.8), rgba(3,37,65, 0)), url('hero-bg.jpg');
+    height: 300px;
+    padding: 50px;
+    color: white;
+}
+
+/* Movie Grid */
+.movie-grid {
+    display: flex;
+    overflow-x: auto; /* เลื่อนซ้ายขวาได้เหมือนในรูป */
+    gap: 20px;
+    padding: 20px 0;
+}
+
+/* Movie Card */
+.movie-card {
+    min-width: 150px;
+    max-width: 150px;
+}
+
+.card-image {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card-image img { width: 100%; height: auto; }
+
+/* วงกลม Rating */
+.rating-circle {
+    position: absolute;
+    bottom: -15px;
+    left: 10px;
+    background: #081c22;
+    color: white;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 2px solid #21d07a;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
